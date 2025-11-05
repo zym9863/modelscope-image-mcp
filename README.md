@@ -4,6 +4,10 @@ English | [中文](README-zh.md)
 
 An MCP (Model Context Protocol) server for generating images via the ModelScope image generation API. This server provides seamless integration with AI assistants, enabling them to create images through natural language prompts with robust async processing and local file management.
 
+<a href="https://glama.ai/mcp/servers/@zym9863/modelscope-image-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@zym9863/modelscope-image-mcp/badge" alt="ModelScope Image Server MCP server" />
+</a>
+
 > IMPORTANT: Earlier drafts of this README mentioned features like returning base64 data, negative prompts, and additional parameters. The current released code (see `src/modelscope_image_mcp/server.py`) implements a focused minimal feature set: one tool `generate_image` that submits an async task and saves the resulting image locally. Planned / upcoming features are listed in the roadmap below.
 
 ## Current Features
